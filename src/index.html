@@ -223,18 +223,19 @@
       <div>
         <h3>A Mac with macOS 26 or later</h3>
         <p>Four of the five apps don’t open on anything older. To check yours, open the Apple menu and choose About This Mac.</p>
-        <h3>A minute the first time you open each app</h3>
-        <p>The apps aren’t notarized by Apple yet, so macOS blocks them until you allow them yourself:</p>
+        <h3>A minute to install</h3>
+        <p>You download one file, about 21 MB, with an installer called {{name}} that puts all five apps on your Mac. It isn’t notarized by Apple yet, so macOS blocks it until you allow it yourself:</p>
         <ol>
-          <li>Open the app. When macOS says it can’t check it, click Done.</li>
+          <li>Open {{name}}. When macOS says it can’t check it, click Done.</li>
           <li>Go to System Settings, then Privacy &amp; Security.</li>
-          <li>Click Open Anyway next to the app’s name, and confirm.</li>
+          <li>Click Open Anyway next to {{name}}, and confirm.</li>
+          <li>Paste the licence key from your receipt, then click Install All.</li>
         </ol>
         <p><a href="https://support.apple.com/en-euro/102445">Read Apple’s advice on opening apps this way</a></p>
       </div>
       <div>
         <h3>Your permission</h3>
-        <p>macOS asks you before an app can do these things.</p>
+        <p>macOS asks you before each app can do these things.</p>
         <dl>
           <div><dt>Typling</dt><dd>Accessibility, to see the word you just typed and correct it</dd></div>
           <div><dt>Grabling</dt><dd>Screen Recording, to take pictures. Microphone, camera and key presses only if you turn them on for a video</dd></div>
@@ -244,6 +245,7 @@
         </dl>
         <h3>No account</h3>
         <p>What you type, copy, capture and play stays on your Mac. There is one exception, and it is off unless you set it up: Typling can ask Claude, an online AI service, about a single unclear word, using your own API key.</p>
+        <p>The {{name}} installer checks your licence key with Polar, the shop that sells it: when you unlock it, each time you open its window, and when you remove the licence. It sends the key, the shop’s and your licence’s ID numbers and, when you unlock, your Mac’s model. The five apps never check the key, so they keep working offline.</p>
       </div>
     </div>
   </div>
