@@ -20,3 +20,7 @@ source to GitHub Actions once.
 The Typling and Copyling demos carry the apps' own keyboard tables and link rules,
 from `layout.rs` and `Cleaner.swift`. Montserrat is used under the
 [SIL Open Font License](src/fonts/OFL.txt).
+
+`src/language-files/` holds the word data inside Typling, published because its
+licence, CC BY-SA 4.0, asks for that. When a Typling release changes its models,
+copy the new `.rkm` files here before it goes out.
