@@ -6,6 +6,8 @@ and writes `dist/`. Nothing to install.
 | Setting | |
 |---|---|
 | `price` | Shown as written, such as `€20` |
+| `salePrice` | The opening price. Empty for none |
+| `saleEnds` | Its last day, such as `2027-01-14`, in UTC. The page goes back to `price` by itself afterwards. While it is empty, the page says "for the first two weeks" |
 | `checkoutUrl` | The shop's link. While it is empty, the page says "Not on sale yet" |
 | `refundDays` | The refund promise. `0` leaves it out |
 | `supportEmail` | Shown in the footer once filled in |

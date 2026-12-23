@@ -1,6 +1,12 @@
 'use strict';
 const $ = (id) => document.getElementById(id);
 
+// The opening price goes by itself after its last day.
+{
+  const last = document.querySelector('[data-sale]')?.dataset.sale;
+  if (last && Date.now() > Date.parse(last + 'T23:59:59Z')) document.body.classList.add('sale-over');
+}
+
 // Menu bar: light up the app being looked at.
 {
   const links = [...document.querySelectorAll('.bar nav a')];

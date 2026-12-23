@@ -5,11 +5,16 @@
 setting is filled in, and <!--if !key--> only while it is not.
 """
 import html, json, re, shutil
+from datetime import date
 from pathlib import Path
 
 root = Path(__file__).resolve().parent
 config = json.loads((root / "config.json").read_text())
 page = (root / "src/index.html").read_text()
+
+# The last day of the opening price. Until it is set, the page says "for the first two weeks".
+last = config["saleEnds"] and date.fromisoformat(config["saleEnds"])
+config["saleUntil"] = f"until {last.day} {last:%B}" if last else "for the first two weeks"
 
 
 def block(found):

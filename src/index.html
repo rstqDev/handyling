@@ -57,7 +57,8 @@
   <div class="pitch">
     <h1>Five small apps for your Mac’s menu bar</h1>
     <p>Fix words typed on the wrong keyboard, take screenshots, clear out junk, give every app its own volume, and paste without the mess.</p>
-    <p class="offer"><a class="button" href="#price">{{price}} for all five</a> <span>Needs macOS 26 or later</span></p>
+    <!--if salePrice--><p class="offer" data-sale="{{saleEnds}}"><a class="button" href="#price">{{salePrice}} for all five</a> <span>Opening price {{saleUntil}}, then {{price}}.<br>Needs macOS 26 or later.</span></p><!--end-->
+    <p class="offer" data-regular><a class="button" href="#price">{{price}} for all five</a> <span>Needs macOS 26 or later</span></p>
   </div>
 </section>
 
@@ -251,9 +252,11 @@
 <section class="price" id="price">
   <div class="wrap">
     <div>
-      <h2>All five for {{price}}</h2>
+      <!--if salePrice--><h2 data-sale>All five for {{salePrice}}</h2>
+      <p data-sale class="then">That’s the opening price {{saleUntil}}. Then it’s {{price}}.</p><!--end-->
+      <h2 data-regular>All five for {{price}}</h2>
       <p>Typling, Grabling, Tidyling, Loudling and Copyling, for Macs with macOS 26 or later.<!--if refundDays--> If they aren’t for you, ask for your money back within {{refundDays}} days.<!--end--></p>
-      <!--if checkoutUrl--><a class="button" href="{{checkoutUrl}}">Buy all five for {{price}}</a><!--end-->
+      <!--if checkoutUrl--><a class="button" href="{{checkoutUrl}}">Buy all five</a><!--end-->
       <!--if !checkoutUrl--><p class="soon">Not on sale yet</p><!--end-->
     </div>
     <div class="icons">
@@ -269,7 +272,7 @@
     <p>© 2026 Rostislav Ladnov. All rights reserved.<!--if supportEmail--> Questions? Write to <a href="mailto:{{supportEmail}}">{{supportEmail}}</a>.<!--end--></p>
     <p>This site has no cookies and no analytics.</p>
     <p>Typling’s word data comes from <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a>, built from OpenSubtitles and used under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Mac and macOS are trademarks of Apple Inc., which has no part in these apps.</p>
-    <!--if draft--><p>Draft: the price and refund promise aren’t final.</p><!--end-->
+    <!--if draft--><p>Draft: the refund promise isn’t final.</p><!--end-->
   </div>
 </footer>
 
