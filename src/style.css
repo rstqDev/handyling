@@ -144,6 +144,8 @@ kbd{font:inherit;font-weight:700;white-space:nowrap}
 .need ol{padding-left:1.3em;display:grid;gap:8px}
 .need ol::marker,.need li::marker{font-weight:800}
 .need dl div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding-block:9px}
+.online{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px}
+.online h3{grid-column:1/-1}
 .need dt{font-weight:800}
 
 .price{background:var(--ink);color:#fff;padding-block:clamp(72px,9vw,120px)}
@@ -178,6 +180,7 @@ footer p{max-width:80ch}
   .tag img{width:min(76px,78%)}
   .pitch{align-self:auto;padding:32px 24px 56px}
   .split,.across,.columns,.price .wrap{grid-template-columns:minmax(0,1fr)}
+  .online{grid-template-columns:minmax(0,1fr)}
   .three{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}
   .icons{grid-template-columns:repeat(5,minmax(0,72px));gap:10px;order:-1}
   .icons img:last-child{grid-column:auto;width:auto}
