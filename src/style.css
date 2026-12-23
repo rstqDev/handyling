@@ -4,7 +4,7 @@
 
 :root{
   color-scheme:light;
-  --indigo:#4a3fd6;--yellow:#ffcc00;--green:#0d5c4a;--blue:#155ff0;--rose:#ff7a9a;
+  --violet:#6a2bde;--yellow:#ffcc00;--green:#0d5c4a;--blue:#155ff0;--rose:#ff7a9a;
   --ink:#17131f;--paper:#fff;--bar:48px;
 }
 *{box-sizing:border-box;min-width:0}
@@ -36,14 +36,14 @@ button,input,textarea{font:inherit;color:inherit}
 .bar nav a{gap:8px;padding-inline:12px;font-weight:600}
 .bar nav svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .bar nav a:hover,.bar nav a[aria-current]{background:var(--on,var(--ink));color:var(--onink,#fff)}
-.bar [href="#typling"]{--on:var(--indigo)}
+.bar [href="#typling"]{--on:var(--violet)}
 .bar [href="#grabling"]{--on:var(--yellow);--onink:var(--ink)}
 .bar [href="#tidyling"]{--on:var(--green)}
 .bar [href="#loudling"]{--on:var(--blue)}
 .bar [href="#copyling"]{--on:var(--rose);--onink:var(--ink)}
 .bar :focus-visible{outline-offset:-4px}
 
-.typling{background:var(--indigo);color:#fff}
+.typling{background:var(--violet);color:#fff}
 .grabling{background:var(--yellow);color:var(--ink)}
 .tidyling{background:var(--green);color:#fff}
 .loudling{background:var(--blue);color:#fff}
@@ -56,7 +56,7 @@ button,input,textarea{font:inherit;color:inherit}
 .offer{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
 .offer span{font-size:15px}
 .button{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:27px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}
-.button:hover{background:var(--indigo)}
+.button:hover{background:var(--violet)}
 .tags{grid-area:1/2;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));height:100%}
 .tag{height:var(--drop);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:14px;padding:0 10px 26px;border-radius:0 0 32px 32px;font-weight:800;font-size:clamp(14px,1.35vw,19px);letter-spacing:-.02em;text-decoration:none;transition:padding .25s}
 .tag img{width:min(92px,86%);filter:drop-shadow(0 3px 8px rgb(0 0 0/.28))}
