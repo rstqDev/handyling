@@ -5,7 +5,7 @@
   "salePrice": "€15",
   "saleEnds": "",
   "checkoutUrl": "",
-  "refundDays": 3,
+  "refundDays": 14,
   "supportEmail": "rstqdev@gmail.com",
   "siteUrl": "https://rstqdev.github.io/handyling"
 }
