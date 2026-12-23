@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{name}}: five Mac menu bar apps</title>
+<meta name="claude:search" content="A product website for a bundle of five Mac menu bar apps: a keyboard layout fixer, a screenshot tool, a Mac cleaner, a per-app volume mixer and a clipboard manager. Each has a small demo to try in the page. Bright flat colour bands, heavy type.">
+<meta name="description" content="Five small apps for your Mac's menu bar: fix text typed on the wrong keyboard, take screenshots, clear out junk, set each app's volume and paste clean.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta property="og:title" content="{{name}}: five Mac menu bar apps">
+<meta property="og:description" content="Typling, Grabling, Tidyling, Loudling and Copyling. One price for all five.">
+<meta property="og:type" content="website">
+<!--if siteUrl--><meta property="og:url" content="{{siteUrl}}">
+<meta property="og:image" content="{{siteUrl}}/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{siteUrl}}/"><!--end-->
+<!--if draft--><meta name="robots" content="noindex"><!--end-->
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <symbol id="g-typling" viewBox="0 0 24 24"><path d="M3 8.5h15M14 4l5 4.5L14 13M21 16H6M10 11.5 5 16l5 4.5" /></symbol>
+  <symbol id="g-grabling" viewBox="0 0 24 24"><path d="M3 8V6a3 3 0 0 1 3-3h2M16 3h2a3 3 0 0 1 3 3v2M21 16v2a3 3 0 0 1-3 3h-2M8 21H6a3 3 0 0 1-3-3v-2M8 9h8v6H8z" /></symbol>
+  <symbol id="g-tidyling" viewBox="0 0 24 24"><path d="M5.6 18.5a9 9 0 1 1 12.8 0M12 13l4-4" /></symbol>
+  <symbol id="g-loudling" viewBox="0 0 24 24"><path d="M5 3v18M12 3v18M19 3v18M3 8h4M10 15h4M17 10h4" /></symbol>
+  <symbol id="g-copyling" viewBox="0 0 24 24"><path d="M4 11h16v10H4zM6 7h12M8 3h8" /></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to the apps</a>
+
+<header class="bar">
+  <a class="brand" href="#top">{{name}}</a>
+  <a class="text" href="#need">What you need</a>
+  <a class="text" href="#price">Price</a>
+  <nav aria-label="Apps">
+    <a href="#typling"><svg><use href="#g-typling"/></svg><span>Typling</span></a>
+    <a href="#grabling"><svg><use href="#g-grabling"/></svg><span>Grabling</span></a>
+    <a href="#tidyling"><svg><use href="#g-tidyling"/></svg><span>Tidyling</span></a>
+    <a href="#loudling"><svg><use href="#g-loudling"/></svg><span>Loudling</span></a>
+    <a href="#copyling"><svg><use href="#g-copyling"/></svg><span>Copyling</span></a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="tags">
+    <a class="tag typling" href="#typling"><img src="img/typling.webp" alt="" width="256" height="256">Typling</a>
+    <a class="tag grabling" href="#grabling"><img src="img/grabling.webp" alt="" width="256" height="256">Grabling</a>
+    <a class="tag tidyling" href="#tidyling"><img src="img/tidyling.webp" alt="" width="256" height="256">Tidyling</a>
+    <a class="tag loudling" href="#loudling"><img src="img/loudling.webp" alt="" width="256" height="256">Loudling</a>
+    <a class="tag copyling" href="#copyling"><img src="img/copyling.webp" alt="" width="256" height="256">Copyling</a>
+  </div>
+  <div class="pitch">
+    <h1>Five small apps for your Mac’s menu bar</h1>
+    <p>Fix words typed on the wrong keyboard, take screenshots, clear out junk, give every app its own volume, and paste without the mess.</p>
+    <!--if salePrice--><p class="offer" data-sale="{{saleEnds}}"><a class="button" href="#price">{{salePrice}} for all five</a> <span>Opening price {{saleUntil}}, then {{price}}.<br>Needs macOS 26 or later.</span></p><!--end-->
+    <p class="offer" data-regular><a class="button" href="#price">{{price}} for all five</a> <span>Needs macOS 26 or later</span></p>
+  </div>
+</section>
+
+<section class="app typling" id="typling">
+  <div class="wrap split">
+    <div class="copy">
+      <h2>Typling</h2>
+      <p class="lead">You typed <span lang="und">ghbdtn</span>. You meant <span lang="ru">привет</span>.</p>
+      <p>Typling notices a word that came out on the wrong keyboard layout and fixes it when you press space.</p>
+      <ul>
+        <li>Works between English and Russian, Ukrainian, Hebrew, Arabic and Greek. German, Spanish, French and Turkish share most keys with English, so there it finds little to fix.</li>
+        <li>Leaves passwords, terminals, file paths and anything it isn’t sure about alone. In our test of 54,000 correctly typed words, it changed none.</li>
+        <li>Undo a fix once and it never touches that word again.</li>
+        <li>Can also fix common typos, if you turn that on.</li>
+      </ul>
+    </div>
+    <div class="demo keys">
+      <label for="typed">Type here on an English keyboard</label>
+      <input id="typed" value="ghbdtn" maxlength="22" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <p id="meant-label">You meant, in <span id="lang">Russian</span></p>
+      <output id="meant" for="typed" lang="ru">привет</output>
+      <div class="chips" role="group" aria-label="Your other keyboard">
+        <button type="button" data-lang="ru" data-word="ghbdtn" aria-pressed="true">Russian</button>
+        <button type="button" data-lang="uk" data-word="ghbdsn" aria-pressed="false">Ukrainian</button>
+        <button type="button" data-lang="el" data-word="geia" aria-pressed="false">Greek</button>
+        <button type="button" data-lang="he" data-word="akuo" aria-pressed="false">Hebrew</button>
+        <button type="button" data-lang="ar" data-word="lvpfh" aria-pressed="false">Arabic</button>
+      </div>
+      <p class="note">This page converts every key. The app first checks whether the result is a real word.</p>
+    </div>
+  </div>
+</section>
+
+<section class="app grabling" id="grabling">
+  <div class="wrap">
+    <div class="copy across">
+      <h2>Grabling</h2>
+      <p class="lead">Screenshots and recordings, ready to drag where you need them.</p>
+    </div>
+    <div class="demo screen">
+      <svg id="scene" viewBox="0 0 1200 600" role="group" aria-label="A sample desktop to take screenshots of">
+        <g id="desktop">
+          <rect width="1200" height="600" fill="#2b1d52"/>
+          <circle cx="930" cy="430" r="330" fill="#ff5a3c"/>
+          <circle cx="930" cy="430" r="225" fill="#ff8a4c"/>
+          <path d="M0 470Q300 330 620 450T1200 420V600H0Z" fill="#46307e"/>
+          <path d="M0 540Q380 430 760 530T1200 510V600H0Z" fill="#1b1236"/>
+          <g id="win-notes">
+            <rect x="90" y="80" width="430" height="350" rx="18" fill="#fff"/>
+            <g fill="#d5d1df"><circle cx="118" cy="107" r="7"/><circle cx="140" cy="107" r="7"/><circle cx="162" cy="107" r="7"/></g>
+            <g fill="#17131f" font-weight="800"><text x="118" y="172" font-size="32">Saturday</text>
+            <g font-size="21" font-weight="500"><text x="156" y="222">Book the ferry</text><text x="156" y="266">Charge the camera</text><text x="156" y="310">Bread, cherries, coffee</text><text x="156" y="354">Call Marta about the keys</text></g></g>
+            <g fill="none" stroke="#4a3fd6" stroke-width="3"><circle cx="130" cy="215" r="10"/><circle cx="130" cy="259" r="10"/><circle cx="130" cy="303" r="10"/><circle cx="130" cy="347" r="10"/></g>
+          </g>
+          <g id="win-photo">
+            <rect x="620" y="130" width="440" height="330" rx="18" fill="#17131f"/>
+            <g fill="#544c66"><circle cx="648" cy="157" r="7"/><circle cx="670" cy="157" r="7"/><circle cx="692" cy="157" r="7"/></g>
+            <rect x="640" y="182" width="400" height="258" fill="#a9dcf2"/>
+            <circle cx="955" cy="240" r="30" fill="#fff3c4"/>
+            <path d="M640 350 740 246 822 330 896 268 1040 384V440H640Z" fill="#2f6d8c"/>
+            <path d="M640 398Q770 356 1040 404V440H640Z" fill="#0f3d55"/>
+            <path d="M770 402h64l-12 16h-40zM800 398v-46l26 42z" fill="#fff"/>
+          </g>
+        </g>
+        <rect class="target" data-of="90 80 430 350" x="90" y="80" width="430" height="350" rx="18" tabindex="0" role="button" aria-label="Capture the notes window"/>
+        <rect class="target" data-of="620 130 440 330" x="620" y="130" width="440" height="330" rx="18" tabindex="0" role="button" aria-label="Capture the photo window"/>
+        <rect id="selection" rx="2" hidden/>
+      </svg>
+      <figure id="shot">
+        <svg viewBox="620 130 440 330" aria-hidden="true"><use href="#desktop"/></svg>
+        <figcaption id="shot-text" aria-live="polite">Copied, 440 by 330</figcaption>
+      </figure>
+      <p class="note"><span class="fine-pointer">Drag across the desktop, or click a window.</span><span class="coarse-pointer">Tap a window to capture it.</span></p>
+    </div>
+    <ul class="three">
+      <li>Capture an area, a window, the full screen, or a page as you scroll it.</li>
+      <li>Draw arrows, number steps, crop, and blur what others shouldn’t see.</li>
+      <li>Copy the text out of anything on screen. It is read on your Mac.</li>
+      <li>Record video with sound, and with your camera or key presses if you like.</li>
+      <li>Turn a recording into a GIF.</li>
+      <li>Pin a picture so it floats above your other windows.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="app tidyling" id="tidyling">
+  <div class="wrap">
+    <div class="copy across">
+      <h2>Tidyling</h2>
+      <p class="lead">See what is slowing your Mac and filling its disk, then decide what goes.</p>
+    </div>
+    <div class="demo disk">
+      <p class="free"><output id="free">4.6 GB</output> <span>to clean up</span></p>
+      <div class="blocks" id="blocks">
+        <label style="--gb:23.4;--c:#ff4b33"><input type="checkbox" value="23.4"><b>23.4 GB</b><span>iPhone debugging files</span></label>
+        <label style="--gb:13.4;--c:#a9c6ff"><input type="checkbox" value="13.4"><b>13.4 GB</b><span>Old build folders</span></label>
+        <label style="--gb:6.6;--c:#ffc72e"><input type="checkbox" value="6.6"><b>6.6 GB</b><span>Downloaded AI models</span></label>
+        <label style="--gb:4.6;--c:#58edb8"><input type="checkbox" value="4.6" checked><b>4.6 GB</b><span>App caches</span></label>
+      </div>
+      <p class="note">Sample sizes. As in the app, only files that come back by themselves are ticked for you.</p>
+    </div>
+    <ul class="three">
+      <li>What you remove goes to the Trash by default, so you can put it back.</li>
+      <li>Shows which apps use the processor and memory, with a button to quit them.</li>
+      <li>Turns off things that start by themselves at login.</li>
+      <li>Uninstalls an app along with the files it left around your Mac.</li>
+      <li>Finds duplicates, and maps which folders take the most space.</li>
+      <li>Runs nothing in the background unless you ask for alerts.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="app loudling" id="loudling">
+  <div class="wrap split">
+    <div class="copy">
+      <h2>Loudling</h2>
+      <p class="lead">Turn the music down without turning the call down.</p>
+      <p>Loudling looks like the Sound menu your Mac already has, with a volume for each app and an equaliser added.</p>
+      <ul>
+        <li>Any app from silent to 200%, for up to twelve apps at once.</li>
+        <li>An equaliser for everything, or a different one for each app.</li>
+        <li>Switch speakers and microphones from the same menu.</li>
+        <li>No audio driver to install. Delete the app and it is gone.</li>
+      </ul>
+    </div>
+    <div class="demo mixer">
+      <div id="mixer"></div>
+      <div class="eq" id="eq" aria-hidden="true"></div>
+      <div class="chips" role="group" aria-label="Equaliser preset" id="presets"></div>
+      <p class="note">A picture of the sound only. This page plays nothing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="app copyling" id="copyling">
+  <div class="wrap split">
+    <div class="copy">
+      <h2>Copyling</h2>
+      <p class="lead">Keeps what you copy, and pastes it clean.</p>
+      <p>Press <kbd>⇧⌘V</kbd> and pick a clip. Clips that suit the app you are in come first.</p>
+      <ul>
+        <li>Strips tracking from links, styles from text, and stray line breaks from PDFs.</li>
+        <li>Finds clips by plain words, such as “link from Safari yesterday”.</li>
+        <li>Fills in forms: line up several clips, then paste them one after another.</li>
+        <li>The history is encrypted on your Mac. Anything from a password manager is not recorded.</li>
+      </ul>
+    </div>
+    <div class="demo clip">
+      <label for="link">You copied</label>
+      <textarea id="link" rows="4" spellcheck="false" autocomplete="off">https://shop.example/winter-coat?size=m&amp;utm_source=newsletter&amp;utm_campaign=sale&amp;fbclid=IwAR2x9</textarea>
+      <p>It pastes as</p>
+      <output id="clean" for="link">https://shop.example/winter-coat?size=m</output>
+      <p class="note" id="clean-note" aria-live="polite">Three tracking codes gone. Try a link of your own. It stays in this page.</p>
+    </div>
+  </div>
+</section>
+
+<section class="need" id="need">
+  <div class="wrap">
+    <h2>What you need before you buy</h2>
+    <div class="columns">
+      <div>
+        <h3>A Mac with macOS 26 or later</h3>
+        <p>Four of the five apps don’t open on anything older. To check yours, open the Apple menu and choose About This Mac.</p>
+        <h3>A minute the first time you open each app</h3>
+        <p>The apps aren’t notarized by Apple yet, so macOS blocks them until you allow them yourself:</p>
+        <ol>
+          <li>Open the app. When macOS says it can’t check it, click Done.</li>
+          <li>Go to System Settings, then Privacy &amp; Security.</li>
+          <li>Click Open Anyway next to the app’s name, and confirm.</li>
+        </ol>
+        <p><a href="https://support.apple.com/en-euro/102445">Read Apple’s advice on opening apps this way</a></p>
+      </div>
+      <div>
+        <h3>Your permission</h3>
+        <p>macOS asks you before an app can do these things.</p>
+        <dl>
+          <div><dt>Typling</dt><dd>Accessibility, to see the word you just typed and correct it</dd></div>
+          <div><dt>Grabling</dt><dd>Screen Recording, to take pictures. Microphone, camera and key presses only if you turn them on for a video</dd></div>
+          <div><dt>Tidyling</dt><dd>Your folders, when you ask it to look there. Your password, for a few system tasks</dd></div>
+          <div><dt>Loudling</dt><dd>System audio, to change its volume and tone. Nothing is recorded</dd></div>
+          <div><dt>Copyling</dt><dd>Accessibility, to paste into the app you are in</dd></div>
+        </dl>
+        <h3>No account</h3>
+        <p>What you type, copy, capture and play stays on your Mac. There is one exception, and it is off unless you set it up: Typling can ask Claude, an online AI service, about a single unclear word, using your own API key.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="wrap">
+    <div>
+      <!--if salePrice--><h2 data-sale>All five for {{salePrice}}</h2>
+      <p data-sale class="then">That’s the opening price {{saleUntil}}. Then it’s {{price}}.</p><!--end-->
+      <h2 data-regular>All five for {{price}}</h2>
+      <p>Typling, Grabling, Tidyling, Loudling and Copyling, for Macs with macOS 26 or later.<!--if refundDays--> If they aren’t for you, ask for your money back within {{refundDays}} days.<!--end--></p>
+      <!--if checkoutUrl--><a class="button" href="{{checkoutUrl}}">Buy all five</a><!--end-->
+      <!--if !checkoutUrl--><p class="soon">Not on sale yet</p><!--end-->
+    </div>
+    <div class="icons">
+      <img src="img/typling.webp" alt="" width="256" height="256"><img src="img/grabling.webp" alt="" width="256" height="256"><img src="img/tidyling.webp" alt="" width="256" height="256"><img src="img/loudling.webp" alt="" width="256" height="256"><img src="img/copyling.webp" alt="" width="256" height="256">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Rostislav Ladnov. All rights reserved.<!--if supportEmail--> Questions? Write to <a href="mailto:{{supportEmail}}">{{supportEmail}}</a>.<!--end--></p>
+    <p>This site has no cookies and no analytics.</p>
+    <p>Typling’s word data comes from <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a>, built from OpenSubtitles and used under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Mac and macOS are trademarks of Apple Inc., which has no part in these apps.</p>
+    <!--if draft--><p>Draft: the refund promise isn’t final.</p><!--end-->
+  </div>
+</footer>
+
+<script src="demos.js"></script>
+</body>
+</html>

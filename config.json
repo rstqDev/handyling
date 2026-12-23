@@ -1,0 +1,11 @@
+{
+  "draft": true,
+  "name": "Handyling",
+  "price": "€20",
+  "salePrice": "€15",
+  "saleEnds": "",
+  "checkoutUrl": "",
+  "refundDays": 14,
+  "supportEmail": "rstqdev@gmail.com",
+  "siteUrl": "https://rstqdev.github.io/handyling"
+}
