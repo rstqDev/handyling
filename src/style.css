@@ -4,7 +4,7 @@
 
 :root{
   color-scheme:light;
-  --violet:#6a2bde;--yellow:#ffcc00;--green:#0d5c4a;--blue:#155ff0;--rose:#ff7a9a;
+  --violet:#7a3ff0;--yellow:#ffcc00;--green:#2cc88f;--blue:#166ce0;--rose:#ff7a9a;
   --ink:#17131f;--paper:#fff;--bar:48px;
 }
 *{box-sizing:border-box;min-width:0}
@@ -30,6 +30,7 @@ button,input,textarea{font:inherit;color:inherit}
 /* The page's navigation is a menu bar, as that is where the apps live. */
 .bar{position:sticky;top:0;z-index:5;height:var(--bar);display:flex;align-items:stretch;gap:24px;padding-inline:24px;background:#fff;font-size:15px;white-space:nowrap}
 .bar a{display:flex;align-items:center;text-decoration:none}
+.brand img{width:24px;height:24px;margin-right:8px}
 .brand{font-weight:800;letter-spacing:-.02em}
 .bar .text:hover{text-decoration:underline}
 .bar nav{margin-left:auto;display:flex}
@@ -38,14 +39,14 @@ button,input,textarea{font:inherit;color:inherit}
 .bar nav a:hover,.bar nav a[aria-current]{background:var(--on,var(--ink));color:var(--onink,#fff)}
 .bar [href="#typling"]{--on:var(--violet)}
 .bar [href="#grabling"]{--on:var(--yellow);--onink:var(--ink)}
-.bar [href="#tidyling"]{--on:var(--green)}
+.bar [href="#tidyling"]{--on:var(--green);--onink:var(--ink)}
 .bar [href="#loudling"]{--on:var(--blue)}
 .bar [href="#copyling"]{--on:var(--rose);--onink:var(--ink)}
 .bar :focus-visible{outline-offset:-4px}
 
 .typling{background:var(--violet);color:#fff}
 .grabling{background:var(--yellow);color:var(--ink)}
-.tidyling{background:var(--green);color:#fff}
+.tidyling{background:var(--green);color:var(--ink)}
 .loudling{background:var(--blue);color:#fff}
 .copyling{background:var(--rose);color:var(--ink)}
 
@@ -108,14 +109,14 @@ kbd{font:inherit;font-weight:700;white-space:nowrap}
 @media (pointer:coarse){.fine-pointer{display:none}.coarse-pointer{display:inline}}
 
 .free{font-size:clamp(20px,2.2vw,28px);font-weight:700}
-.free output{font-size:clamp(52px,8vw,104px);font-weight:800;letter-spacing:-.045em;line-height:1;color:#58edb8;font-variant-numeric:tabular-nums}
+.free output{font-size:clamp(52px,8vw,104px);font-weight:800;letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
 .free span{margin-left:.3em}
 .blocks{display:flex;gap:6px;height:290px;margin-block:20px 14px}
 .blocks label{position:relative;flex:var(--gb) 1 118px;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;border-radius:10px;background:var(--c);color:var(--ink);font-size:15px;font-weight:600;line-height:1.25;cursor:pointer;transition:transform .25s}
 .blocks b{font-size:clamp(20px,2.3vw,32px);font-weight:800;letter-spacing:-.03em}
 .blocks input{position:absolute;top:16px;left:16px;width:26px;height:26px;margin:0;accent-color:var(--ink)}
 .blocks label:has(:checked){transform:translateY(14px)}
-.blocks label:focus-within:has(:focus-visible){outline:3px solid #fff;outline-offset:3px}
+.blocks label:focus-within:has(:focus-visible){outline:3px solid var(--ink);outline-offset:3px}
 .disk .note{padding-top:14px}
 
 .mixer{padding:clamp(20px,3vw,36px);border-radius:28px;background:#fff;color:var(--ink)}
