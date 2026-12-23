@@ -4,7 +4,7 @@
 
 :root{
   color-scheme:light;
-  --violet:#7a3ff0;--yellow:#ffcc00;--green:#2cc88f;--blue:#166ce0;--rose:#ff7a9a;
+  --violet:#7434ea;--yellow:#ffcc00;--green:#2cc88f;--blue:#166ce0;--rose:#ff7a9a;
   --ink:#17131f;--paper:#fff;--bar:48px;
 }
 *{box-sizing:border-box;min-width:0}
