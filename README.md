@@ -24,3 +24,6 @@ from `layout.rs` and `Cleaner.swift`. Montserrat is used under the
 `src/language-files/` holds the word data inside Typling, published because its
 licence, CC BY-SA 4.0, asks for that. When a Typling release changes its models,
 copy the new `.rkm` files here before it goes out.
+
+Handyling looks for its updates in this repository's releases. Keep the repository
+public and its name unchanged, and publish nothing else as a release.
