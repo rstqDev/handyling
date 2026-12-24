@@ -4,7 +4,7 @@
 
 :root{
   color-scheme:light;
-  --violet:#7434ea;--yellow:#ffcc00;--green:#2cc88f;--blue:#166ce0;--rose:#ff7a9a;
+  --violet:#7630f0;--yellow:#ffb900;--green:#00a56a;--blue:#0a6bff;--rose:#f22b62;
   --ink:#17131f;--paper:#fff;--bar:48px;
 }
 *{box-sizing:border-box;min-width:0}
@@ -98,7 +98,7 @@ kbd{font:inherit;font-weight:700;white-space:nowrap}
 #scene{display:block;width:100%;height:auto;border-radius:20px;cursor:crosshair;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 #scene text{font-family:Montserrat,sans-serif}
 .target{fill:transparent;stroke:transparent;stroke-width:5;outline:0}
-.target:hover,.target:focus-visible{stroke:var(--yellow);fill:rgb(255 204 0/.14)}
+.target:hover,.target:focus-visible{stroke:var(--yellow);fill:rgb(255 185 0/.14)}
 #scene.dragging .target{stroke:transparent;fill:transparent}
 #selection{fill:rgb(255 255 255/.18);stroke:#fff;stroke-width:3;pointer-events:none}
 #shot{position:absolute;right:24px;bottom:56px;width:min(250px,34%);padding:10px;border-radius:14px;background:#fff;box-shadow:0 14px 40px rgb(0 0 0/.35);pointer-events:none}
